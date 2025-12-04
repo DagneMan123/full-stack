@@ -1,0 +1,159 @@
+.newsletter {
+  width: 90%;
+  max-width: 1200px;
+  margin: 80px auto;
+  padding: 60px 40px;
+  background: linear-gradient(180deg, #fde1ff 0%, #e1ffea22 100%);
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+.newsletter::before {
+  content: '';
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  width: 120px;
+  height: 120px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.newsletter::after {
+  content: '';
+  position: absolute;
+  bottom: -30px;
+  left: -30px;
+  width: 150px;
+  height: 150px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.newsletter h1 {
+  color: #454545;
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+  position: relative;
+  z-index: 1;
+}
+
+.newsletter p {
+  color: #454545;
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  z-index: 1;
+}
+
+.newsletter div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  width: 100%;
+  max-width: 600px;
+  height: 60px;
+  border-radius: 50px;
+  border: 1px solid #e3e3e3;
+  margin: 0 auto;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  position: relative;
+  z-index: 1;
+}
+
+.newsletter input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 0 24px;
+  font-size: 1rem;
+  height: 100%;
+  background: transparent;
+}
+
+.newsletter input::placeholder {
+  color: #a1a1a1;
+}
+
+.newsletter button {
+  width: 160px;
+  height: 100%;
+  border: none;
+  border-radius: 50px;
+  background: #000;
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.newsletter button:hover {
+  background: #333;
+  transform: translateY(-2px);
+}
+
+.newsletter button:active {
+  transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .newsletter {
+    padding: 40px 20px;
+    margin: 60px auto;
+  }
+  
+  .newsletter h1 {
+    font-size: 1.8rem;
+  }
+  
+  .newsletter p {
+    font-size: 1rem;
+  }
+  
+  .newsletter div {
+    flex-direction: column;
+    height: auto;
+    border-radius: 12px;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+  }
+  
+  .newsletter input {
+    width: 100%;
+    height: 50px;
+    border-radius: 50px;
+    border: 1px solid #e3e3e3;
+    margin-bottom: 15px;
+    padding: 0 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  }
+  
+  .newsletter button {
+    width: 100%;
+    height: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .newsletter h1 {
+    font-size: 1.5rem;
+  }
+  
+  .newsletter p {
+    font-size: 0.9rem;
+  }
+}

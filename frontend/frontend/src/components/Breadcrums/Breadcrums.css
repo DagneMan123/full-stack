@@ -1,0 +1,37 @@
+.breadcrums {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #5e5e5e;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 20px 0;
+    text-transform: capitalize;
+}
+
+.breadcrums img {
+    width: 10px;
+    height: 10px;
+    object-fit: contain;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .breadcrums {
+        font-size: 14px;
+        margin: 15px 0;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 480px) {
+    .breadcrums {
+        font-size: 12px;
+        gap: 6px;
+    }
+    
+    .breadcrums img {
+        width: 8px;
+        height: 8px;
+    }
+}

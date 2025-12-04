@@ -1,0 +1,75 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 70px;
+}
+
+/* Target logo and the following p element */
+.nav-logo {
+  height: 45px;
+  width: auto;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  margin-right: 0.75rem; /* Space between logo and text */
+}
+
+.nav-logo:hover {
+  transform: scale(1.05);
+}
+
+.navbar p {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-right: auto; /* Pushes the profile to the right */
+}
+
+.nav-profile {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  object-fit: cover;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.nav-profile:hover {
+  transform: scale(1.1);
+  border-color: #3498db;
+  box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 1rem;
+    height: 60px;
+  }
+  
+  .nav-logo {
+    height: 35px;
+    margin-right: 0.5rem;
+  }
+  
+  .navbar p {
+    font-size: 1.4rem;
+    letter-spacing: 0.5px;
+  }
+  
+  .nav-profile {
+    height: 35px;
+    width: 35px;
+  }
+}

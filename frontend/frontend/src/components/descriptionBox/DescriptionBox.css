@@ -1,0 +1,200 @@
+/* DescriptionBox.css */
+
+.descriptionbox {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.descriptionbox-navigator {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #e1e5e9;
+}
+
+.descriptionbox-nav-box {
+  padding: 16px 32px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #6b7280;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  border-bottom: 3px solid transparent;
+}
+
+.descriptionbox-nav-box:hover {
+  color: #374151;
+  background-color: #f9fafb;
+}
+
+.descriptionbox-nav-box:not(.fade) {
+  color: #111827;
+  border-bottom-color: #2563eb;
+}
+
+.descriptionbox-nav-box.fade {
+  opacity: 0.7;
+}
+
+.descriptionbox-nav-box.fade:hover {
+  opacity: 1;
+}
+
+.descriptionbox-description {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 32px;
+  line-height: 1.7;
+  color: #374151;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #f3f4f6;
+}
+
+.descriptionbox-description p {
+  margin-bottom: 20px;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.descriptionbox-description p:last-child {
+  margin-bottom: 0;
+}
+
+.descriptionbox-description p br {
+  margin-bottom: 12px;
+  content: "";
+  display: block;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .descriptionbox {
+    padding: 0 16px;
+  }
+  
+  .descriptionbox-navigator {
+    margin-bottom: 20px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  
+  .descriptionbox-navigator::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .descriptionbox-nav-box {
+    padding: 14px 24px;
+    font-size: 16px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  
+  .descriptionbox-description {
+    padding: 24px;
+    border-radius: 8px;
+  }
+  
+  .descriptionbox-description p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+}
+
+@media (max-width: 480px) {
+  .descriptionbox {
+    padding: 0 12px;
+  }
+  
+  .descriptionbox-nav-box {
+    padding: 12px 20px;
+    font-size: 15px;
+  }
+  
+  .descriptionbox-description {
+    padding: 20px;
+    border-radius: 6px;
+  }
+  
+  .descriptionbox-description p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+}
+
+/* Large screens */
+@media (min-width: 1440px) {
+  .descriptionbox {
+    max-width: 1400px;
+  }
+  
+  .descriptionbox-description {
+    padding: 40px;
+  }
+  
+  .descriptionbox-description p {
+    font-size: 17px;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .descriptionbox-nav-box:not(.fade) {
+    color: #000000;
+    border-bottom-color: #000000;
+  }
+  
+  .descriptionbox-description {
+    border: 2px solid #000000;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .descriptionbox-nav-box {
+    transition: none;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .descriptionbox-nav-box {
+    color: #9ca3af;
+  }
+  
+  .descriptionbox-nav-box:hover {
+    color: #e5e7eb;
+    background-color: #374151;
+  }
+  
+  .descriptionbox-nav-box:not(.fade) {
+    color: #ffffff;
+    border-bottom-color: #3b82f6;
+  }
+  
+  .descriptionbox-description {
+    background: #1f2937;
+    color: #e5e7eb;
+    border-color: #374151;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  }
+}
+
+/* Print styles */
+@media print {
+  .descriptionbox-navigator {
+    display: none;
+  }
+  
+  .descriptionbox-description {
+    box-shadow: none;
+    border: 1px solid #000000;
+    background: #ffffff;
+    color: #000000;
+  }
+}

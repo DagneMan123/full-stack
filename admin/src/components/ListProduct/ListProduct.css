@@ -1,0 +1,527 @@
+/* ========== MAIN CONTAINER ========== */
+.list-product {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: calc(100% - 250px);
+    margin-left: 250px;
+    padding: 20px;
+    border-radius: 8px;
+    background: white;
+    box-sizing: border-box;
+    min-height: 100vh;
+}
+
+.list-product h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    text-align: center;
+    width: 100%;
+    padding: 0 10px;
+    box-sizing: border-box;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+/* ========== HEADER GRID - NO CUTTING GUARANTEED ========== */
+.listproduct-format-main {
+    display: grid;
+    grid-template-columns: 80px minmax(120px, 1fr) minmax(80px, 1fr) minmax(80px, 1fr) minmax(100px, 1fr) 70px;
+    gap: 8px;
+    width: 100%;
+    padding: 12px 8px;
+    color: #2c3e50;
+    font-size: 12px;
+    font-weight: 700;
+    align-items: center;
+    text-align: center;
+    background: #f8f9fa;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+.listproduct-format-main p {
+    margin: 0;
+    padding: 8px 4px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #2c3e50;
+    line-height: 1.2;
+    word-wrap: break-word;
+    word-break: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+    text-align: center;
+    min-height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e9ecef;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* ========== PRODUCT ITEMS CONTAINER ========== */
+.listproduct-allproducts {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.listproduct-allproducts hr {
+    border: none;
+    border-top: 1px solid #e9ecef;
+    margin: 8px 0;
+    width: 100%;
+}
+
+/* ========== PRODUCT ROWS - NO CUTTING GUARANTEED ========== */
+.listproduct-format {
+    display: grid;
+    grid-template-columns: 80px minmax(120px, 1fr) minmax(80px, 1fr) minmax(80px, 1fr) minmax(100px, 1fr) 70px;
+    gap: 8px;
+    width: 100%;
+    padding: 10px 8px;
+    align-items: center;
+    text-align: center;
+    border-bottom: 1px solid #f1f1f1;
+    box-sizing: border-box;
+}
+
+.listproduct-format:hover {
+    background-color: #f8f9fa;
+    border-radius: 6px;
+}
+
+/* ========== PRODUCT CONTENT - NO CUTTING ========== */
+.listproduct-product-icon {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    border-radius: 4px;
+    border: 1px solid #e9ecef;
+    background: white;
+    padding: 2px;
+    box-sizing: border-box;
+    justify-self: center;
+}
+
+.listproduct-format p {
+    margin: 0;
+    padding: 6px 3px;
+    font-size: 12px;
+    color: #454545;
+    line-height: 1.3;
+    word-wrap: break-word;
+    word-break: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+    text-align: center;
+    min-height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 3px;
+    box-sizing: border-box;
+}
+
+/* Price Styling */
+.listproduct-format p:nth-child(3) {
+    color: #6c757d;
+    text-decoration: line-through;
+    font-size: 11px;
+    background: #fff5f5;
+}
+
+.listproduct-format p:nth-child(4) {
+    color: #28a745;
+    font-weight: 600;
+    font-size: 12px;
+    background: #f0fff4;
+}
+
+.listproduct-format p:nth-child(5) {
+    color: #6f42c1;
+    font-weight: 500;
+    text-transform: capitalize;
+    font-size: 11px;
+    background: #f8f9ff;
+}
+
+.listproduct-remove-icon {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 3px;
+    background: white;
+    border: 1px solid #e9ecef;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+    justify-self: center;
+}
+
+.listproduct-remove-icon:hover {
+    background: #ffe6e6;
+    transform: scale(1.1);
+}
+
+/* ========== RESPONSIVE DESIGN - NO CUTTING GUARANTEED ========== */
+
+/* Large Tablets (769px - 1024px) */
+@media (max-width: 1024px) {
+    .list-product {
+        width: calc(100% - 200px);
+        margin-left: 200px;
+        padding: 15px;
+    }
+    
+    .listproduct-format-main,
+    .listproduct-format {
+        grid-template-columns: 70px minmax(110px, 1fr) minmax(70px, 1fr) minmax(70px, 1fr) minmax(90px, 1fr) 60px;
+        gap: 6px;
+    }
+    
+    .listproduct-format-main p {
+        font-size: 11px;
+        padding: 7px 3px;
+        min-height: 32px;
+    }
+    
+    .listproduct-format p {
+        font-size: 11px;
+        padding: 5px 2px;
+        min-height: 30px;
+    }
+    
+    .listproduct-product-icon {
+        width: 45px;
+        height: 45px;
+    }
+}
+
+/* Tablets (601px - 768px) */
+@media (max-width: 768px) {
+    .list-product {
+        width: calc(100% - 180px);
+        margin-left: 180px;
+        padding: 12px;
+    }
+    
+    .list-product h1 {
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+    
+    .listproduct-format-main,
+    .listproduct-format {
+        grid-template-columns: 60px minmax(100px, 1fr) minmax(60px, 1fr) minmax(60px, 1fr) minmax(80px, 1fr) 50px;
+        gap: 5px;
+    }
+    
+    .listproduct-format-main p {
+        font-size: 10px;
+        padding: 6px 2px;
+        min-height: 30px;
+        line-height: 1.1;
+    }
+    
+    .listproduct-format p {
+        font-size: 10px;
+        padding: 4px 2px;
+        min-height: 28px;
+        line-height: 1.2;
+    }
+    
+    .listproduct-product-icon {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .listproduct-remove-icon {
+        width: 16px;
+        height: 16px;
+    }
+}
+
+/* Large Phones (481px - 600px) */
+@media (max-width: 600px) {
+    .list-product {
+        width: calc(100% - 60px);
+        margin-left: 60px;
+        padding: 10px 8px;
+    }
+    
+    .list-product h1 {
+        font-size: 18px;
+        margin-bottom: 12px;
+        padding: 0 5px;
+    }
+    
+    .listproduct-format-main,
+    .listproduct-format {
+        grid-template-columns: 50px minmax(90px, 1fr) minmax(55px, 1fr) minmax(55px, 1fr) minmax(70px, 1fr) 45px;
+        gap: 4px;
+        padding: 8px 4px;
+    }
+    
+    .listproduct-format-main p {
+        font-size: 9px;
+        padding: 5px 2px;
+        min-height: 28px;
+        line-height: 1.1;
+    }
+    
+    .listproduct-format p {
+        font-size: 9px;
+        padding: 4px 2px;
+        min-height: 26px;
+        line-height: 1.1;
+    }
+    
+    .listproduct-product-icon {
+        width: 35px;
+        height: 35px;
+    }
+    
+    .listproduct-remove-icon {
+        width: 14px;
+        height: 14px;
+        padding: 3px;
+    }
+}
+
+/* Medium Phones (426px - 480px) */
+@media (max-width: 480px) {
+    .list-product {
+        width: calc(100% - 60px);
+        margin-left: 60px;
+        padding: 8px 6px;
+    }
+    
+    .list-product h1 {
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+    
+    .listproduct-format-main,
+    .listproduct-format {
+        grid-template-columns: 45px minmax(80px, 1fr) minmax(50px, 1fr) minmax(50px, 1fr) minmax(65px, 1fr) 40px;
+        gap: 3px;
+        padding: 6px 3px;
+    }
+    
+    .listproduct-format-main p {
+        font-size: 8px;
+        padding: 4px 1px;
+        min-height: 26px;
+        line-height: 1.1;
+    }
+    
+    .listproduct-format p {
+        font-size: 8px;
+        padding: 3px 1px;
+        min-height: 24px;
+        line-height: 1.1;
+    }
+    
+    .listproduct-product-icon {
+        width: 32px;
+        height: 32px;
+    }
+    
+    .listproduct-remove-icon {
+        width: 12px;
+        height: 12px;
+        padding: 2px;
+    }
+}
+
+/* Small Phones (376px - 425px) */
+@media (max-width: 425px) {
+    .list-product {
+        width: calc(100% - 50px);
+        margin-left: 50px;
+        padding: 6px 4px;
+    }
+    
+    .list-product h1 {
+        font-size: 15px;
+        margin-bottom: 8px;
+    }
+    
+    .listproduct-format-main,
+    .listproduct-format {
+        grid-template-columns: 40px minmax(70px, 1fr) minmax(45px, 1fr) minmax(45px, 1fr) minmax(60px, 1fr) 35px;
+        gap: 2px;
+        padding: 5px 2px;
+    }
+    
+    .listproduct-format-main p {
+        font-size: 7px;
+        padding: 3px 1px;
+        min-height: 24px;
+        line-height: 1.1;
+    }
+    
+    .listproduct-format p {
+        font-size: 7px;
+        padding: 3px 1px;
+        min-height: 22px;
+        line-height: 1.1;
+    }
+    
+    .listproduct-product-icon {
+        width: 30px;
+        height: 30px;
+    }
+    
+    .listproduct-remove-icon {
+        width: 11px;
+        height: 11px;
+        padding: 2px;
+    }
+}
+
+/* Extra Small Phones (321px - 375px) */
+@media (max-width: 375px) {
+    .list-product {
+        width: calc(100% - 50px);
+        margin-left: 50px;
+        padding: 5px 3px;
+    }
+    
+    .list-product h1 {
+        font-size: 14px;
+        margin-bottom: 6px;
+    }
+    
+    .listproduct-format-main,
+    .listproduct-format {
+        grid-template-columns: 35px minmax(65px, 1fr) minmax(40px, 1fr) minmax(40px, 1fr) minmax(55px, 1fr) 30px;
+        gap: 2px;
+        padding: 4px 2px;
+    }
+    
+    .listproduct-format-main p {
+        font-size: 7px;
+        padding: 3px 1px;
+        min-height: 22px;
+        line-height: 1.1;
+    }
+    
+    .listproduct-format p {
+        font-size: 7px;
+        padding: 3px 1px;
+        min-height: 20px;
+        line-height: 1.1;
+    }
+    
+    .listproduct-product-icon {
+        width: 28px;
+        height: 28px;
+    }
+    
+    .listproduct-remove-icon {
+        width: 10px;
+        height: 10px;
+        padding: 1px;
+    }
+}
+
+/* Ultra Small Phones (320px and below) */
+@media (max-width: 320px) {
+    .list-product {
+        width: calc(100% - 50px);
+        margin-left: 50px;
+        padding: 4px 2px;
+    }
+    
+    .list-product h1 {
+        font-size: 13px;
+        margin-bottom: 5px;
+    }
+    
+    .listproduct-format-main,
+    .listproduct-format {
+        grid-template-columns: 32px minmax(60px, 1fr) minmax(38px, 1fr) minmax(38px, 1fr) minmax(50px, 1fr) 28px;
+        gap: 1px;
+        padding: 3px 1px;
+    }
+    
+    .listproduct-format-main p {
+        font-size: 6px;
+        padding: 2px 1px;
+        min-height: 20px;
+        line-height: 1.1;
+    }
+    
+    .listproduct-format p {
+        font-size: 6px;
+        padding: 2px 1px;
+        min-height: 18px;
+        line-height: 1.1;
+    }
+    
+    .listproduct-product-icon {
+        width: 25px;
+        height: 25px;
+    }
+    
+    .listproduct-remove-icon {
+        width: 9px;
+        height: 9px;
+        padding: 1px;
+    }
+}
+
+/* ========== NO CUTTING GUARANTEE ========== */
+.listproduct-format-main p,
+.listproduct-format p {
+    overflow: visible !important;
+    white-space: normal !important;
+    word-break: break-word !important;
+    overflow-wrap: break-word !important;
+    hyphens: auto !important;
+}
+
+/* Empty and Loading States */
+.listproduct-allproducts:empty::before {
+    content: "Loading products...";
+    display: block;
+    text-align: center;
+    color: #6c757d;
+    font-style: italic;
+    padding: 40px 20px;
+    font-size: 16px;
+}
+
+.listproduct-allproducts:not(:has(.listproduct-format))::after {
+    content: "No products available";
+    display: block;
+    text-align: center;
+    color: #6c757d;
+    font-style: italic;
+    padding: 40px 20px;
+    font-size: 16px;
+}
+
+/* Scrollbar for better mobile experience */
+.listproduct-allproducts {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.listproduct-allproducts::-webkit-scrollbar {
+    height: 4px;
+}
+
+.listproduct-allproducts::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 2px;
+}
